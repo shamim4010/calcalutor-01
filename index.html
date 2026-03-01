@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<body class="w-full h-screen overflow-hidden bg-[#253144] font-['Oswald',sans-serif]">
+    <div class="w-[400px] bg-[#253144] relative top-[50%] left-[50%] translate-x-[-50%] translate-y-[-50%] pt-12 pb-2 rounded-3xl shadow-[-4px_-4px_12px_rgba(255,255,255,0.2),4px_4px_12px_rgba(0,0,0,0.5)]">
+        <div class="display w-[90%] h-[70px] mx-auto p-3 flex justify-end items-end text-[rgba(255,255,255,0.4)] text-3xl rounded-xl overflow-hidden shadow-[inset_-2px_-2px_10px_rgba(255,255,255,0.2),inset_2px_2px_12px_rgba(0,0,0,0.5)]">0</div>
+        <div class="all-button">
+            <button id="btn-ac" class="btn-ac btn">AC</button>
+            <button id="btn-delete" class="btn-del btn">DEL</button>
+            <button id="btn-modulus" class="btn-m btn">%</button>
+            <button id="btn-division" class="btn-d btn">/</button>
+            <button id="btn-7" class="btn-7 btn">7</button>
+            <button id="btn-8" class="btn-8 btn">8</button>
+            <button id="btn-9" class="btn-9 btn">9</button>
+            <button id="btn-multiply" class="btn-mlp btn">*</button>
+            <button id="btn-4" class="btn-4 btn">4</button>
+            <button id="btn-5" class="btn-5 btn">5</button>
+            <button id="btn-6" class="btn-6 btn">6</button>
+            <button id="btn-subtraction" class="btn-sub btn">-</button>
+            <button id="btn-1" class="btn-1 btn">1</button>
+            <button id="btn-2" class="btn-2 btn">2</button>
+            <button id="btn-3" class="btn-3 btn">3</button>
+            <button id="btn-addition" class="btn-add btn">+</button>
+            <button id="btn-00" class="btn-dz btn">00</button>
+            <button id="btn-0" class="btn-z btn">0</button>
+            <button id="btn-dot" class="btn-dot btn">.</button>
+            <button id="btn-equal" class="btn-equal btn">=</button>
+        </div>
+    </div>
+    <script src="./js/script.js"></script>r
+</body>
+</html>
